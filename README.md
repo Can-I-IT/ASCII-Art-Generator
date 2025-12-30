@@ -2,6 +2,15 @@
 
 Convert images to ASCII art OR convert text to ASCII art banners!
 
+A fun Python toolkit to create beautiful ASCII art from images and text. Perfect for terminal art, README decorations, or just having fun!
+
+## Quick Features
+
+- 🖼️ **Image to ASCII**: Convert any image to beautiful ASCII art
+- 📝 **Text to ASCII**: 100+ fonts for creative text banners
+- 💾 **Export Options**: Save to files or display in terminal
+- ⚙️ **Customizable**: Adjust width, fonts, and more
+
 ## Installation
 
 ```bash
@@ -10,65 +19,68 @@ pip install -r requirements.txt
 
 ## Usage
 
-### Basic usage (print to console):
+### Image to ASCII Art
+
 ```bash
-python ascii_generator.py path/to/your/image.jpg
+# Basic usage
+python ascii_generator.py image.jpg
+
+# With custom width
+python ascii_generator.py image.jpg -w 150
+
+# Save to file
+python ascii_generator.py image.jpg -o output.txt
 ```
 
-### Custom width:
+### Text to ASCII Art
+
 ```bash
-python ascii_generator.py path/to/your/image.jpg -w 150
+# Basic usage
+python text_to_ascii.py "Hello"
+
+# With specific font
+python text_to_ascii.py "Hello" -f slant
+
+# Preview multiple fonts
+python text_to_ascii.py "Hello" -p
+
+# List all fonts
+python text_to_ascii.py -l
+
+# Save to file
+python text_to_ascii.py "Hello" -o banner.txt
 ```
 
-### Save to file:
+## Documentation
+
+For detailed instructions, see [USER_MANUAL.md](USER_MANUAL.md)
+
+Popular fonts to try: `standard`, `slant`, `banner`, `big`, `block`, `bubble`, `digital`, `isometric1`, `letters`, `alligator`
+
+## Examples
+
+### Image to ASCII
+
 ```bash
-python ascii_generator.py path/to/your/image.jpg -o output.txt
+python ascii_generator.py rose.jpg -w 100
 ```
 
-### Both custom width and save:
+### Text to ASCII
+
 ```bash
-python ascii_generator.py path/to/your/image.jpg -w 150 -o output.txt
+python text_to_ascii.py "HELLO WORLD" -f banner
 ```
 
 ## Tips
 
-- Smaller width (50-80) works better for detailed images
-- Larger width (100-150) works for simpler images
-- Try different images to see what looks best!
-- Photos with good contrast work better than low-contrast images
+- **Images**: Use high-contrast photos for best results
+- **Width**: 50-80 for detailed images, 100-150 for simple ones
+- **Fonts**: Use `-p` flag to preview before saving
 
-## How it works
+## Troubleshooting
 
-### Image to ASCII (ascii_generator.py)
-1. Loads an image using PIL/Pillow
-2. Resizes it to the specified width
-3. Converts to grayscale
-4. Maps each pixel's brightness to an ASCII character
-5. Outputs or saves the result
+See [USER_MANUAL.md](USER_MANUAL.md#troubleshooting) for common issues.
 
-### Text to ASCII (text_to_ascii.py)
+## License
 
-**Basic usage:**
-```bash
-python text_to_ascii.py "Hello World"
-```
-
-**With different font:**
-```bash
-python text_to_ascii.py "Hello" -f slant
-```
-
-**Preview in multiple fonts:**
-```bash
-python text_to_ascii.py "Hello" -p
-```
-
-**List all available fonts:**
-```bash
-python text_to_ascii.py -l
-```
-
-**Save to file:**
-```bash
-python text_to_ascii.py "Hello" -o banner.txt
-```
+MIT License - Feel free to use and modify!
